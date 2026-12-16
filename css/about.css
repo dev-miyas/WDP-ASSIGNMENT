@@ -84,18 +84,7 @@ a {
   color: #2b4a3c;
 }
 
-.status {
-  margin-top: 24px;
-  padding: 14px;
-  border: 1px dashed #b9b09c;
-  font-size: 14px;
-}
 
-.status h4 {
-  font-size: 12px;
-  letter-spacing: 1px;
-  margin-bottom: 6px;
-}
 
 .social-media {
   margin-top: auto;
@@ -153,13 +142,7 @@ a {
   border: 1px solid #ddd3c2;
 }
 
-.about-image p {
-  margin-top: 12px;
-  font-family: Georgia, serif;
-  font-style: italic;
-  font-size: 14px;
-  color: #3d6b55;
-}
+
 
 .personal-info {
   display: flex;
@@ -235,21 +218,14 @@ a {
   margin-bottom: 10px;
 }
 
-@media (max-width: 700px) {
-  .container {
-    flex-direction: column;
-  }
-
-  .left-column {
-    width: 100%;
-  }
-
-  .about-section {
-    flex-direction: column;
-  }
-
-  .about-section h2 {
-    width: auto;
-    margin-bottom: 12px;
-  }
+.site-footer {
+  margin-top: 64px;
+  margin-left: 90px;
+  margin-right: 90px;
+  padding-top: 24px;
+  border-top: 1px solid #ddd3c2;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #777;
 }
