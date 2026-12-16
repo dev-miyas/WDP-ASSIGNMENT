@@ -1,0 +1,297 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #faf7f2;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  color: #3d6b55;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.left-column {
+  width: 248px;
+  flex-shrink: 0;
+  background-color: #f5f2eb;
+  border-right: 1px solid #e3ddd0;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #ddd6c6;
+}
+
+.logo-box {
+  width: 40px;
+  height: 40px;
+  background-color: #3d6b55;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+}
+
+.logo-name {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  color: #222;
+}
+
+.logo-role {
+  font-size: 13px;
+  color: #777;
+}
+
+.navigation ul {
+  list-style: none;
+  margin-top: 16px;
+}
+
+.navigation a {
+  display: block;
+  padding: 16px 14px;
+  border-bottom: 1px solid #ddd6c6;
+  border-left: 3px solid transparent;
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.navigation a.active {
+  background-color: #e6eee9;
+  border-left-color: #3d6b55;
+  font-weight: bold;
+  color: #2b4a3c;
+}
+
+.social-media {
+  margin-top: auto;
+  font-size: 14px;
+}
+
+.social-media ul {
+  list-style: none;
+}
+
+.social-media li {
+  margin-bottom: 8px;
+}
+
+.social-media a {
+  color: #333;
+}
+
+.right-column {
+  flex: 1;
+  max-width: 848px;
+  padding: 60px 56px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #3d6b55;
+  margin-bottom: 8px;
+}
+
+.page-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: normal;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+.intro {
+  font-size: 18px;
+  color: #555;
+  max-width: 580px;
+  margin-bottom: 56px;
+}
+
+.contact-layout {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  margin-bottom: 56px;
+}
+
+.form-box {
+  flex: 1;
+  background-color: #fdfbf7;
+  border: 1px solid #ddd3c2;
+  padding: 28px 32px;
+}
+
+.form-box h2 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: normal;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.field-row {
+  display: flex;
+  gap: 16px;
+}
+
+.field {
+  flex: 1;
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d5cbb8;
+  background-color: #faf7f2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #333;
+}
+
+.field textarea {
+  height: 160px;
+}
+
+.send-button {
+  background-color: #3d6b55;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 14px 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.side {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.email-card {
+  background-color: #3d6b55;
+  color: #fff;
+  padding: 20px 22px;
+  margin-bottom: 32px;
+}
+
+.email-label {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.email-address {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  word-break: break-all;
+}
+
+.elsewhere-title {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.link-list {
+  border-top: 1px solid #ddd3c2;
+}
+
+.link-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #ddd3c2;
+  text-decoration: none;
+}
+
+.link-name {
+  font-size: 15px;
+  font-weight: bold;
+  color: #222;
+}
+
+.link-handle {
+  font-size: 14px;
+  color: #666;
+}
+
+.reply-note {
+  margin-top: 24px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  color: #3d6b55;
+}
+
+.site-footer {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid #ddd3c2;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-column {
+    width: 100%;
+  }
+
+  .contact-layout {
+    flex-direction: column;
+  }
+
+  .side {
+    width: 100%;
+  }
+
+  .field-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
